@@ -23,6 +23,9 @@
   a{color:var(--accent)}
   .mail{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:8px 22px;border-radius:999px;margin-top:8px}
   footer{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}
+  nav{text-align:center;margin-top:6px;font-size:15px}
+  nav a{margin:0 8px}
+  .note{color:var(--muted);font-size:15px}
   @media (prefers-color-scheme:dark){
     :root{--ink:#ece9e0;--muted:#a9b0a6;--accent:#4cc39a;--bg:#141816;--card:#1c211e;--line:#2e352f}
     .mail{color:#0c1512}
@@ -35,59 +38,120 @@
     <div class="mark">✦</div>
     <h1>لمّة</h1>
     <p class="tag">عزيمتك مرتبة — الخصوصية والدعم</p>
+    <nav><a href="./">الخصوصية والدعم</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="#en">English</a></nav>
   </header>
 
   <section>
     <h2>سياسة الخصوصية</h2>
-    <p>آخر تحديث: 19 ديسمبر 2026</p>
-    <p>«لمّة» تطبيق لتنظيم المناسبات: الضيوف وردودهم، و«من يجيب وش»، وتقسيم الحساب. صُمم ليعمل دون حسابات، وبأقل قدر ممكن من البيانات.</p>
+    <p>آخر تحديث: 31 ديسمبر 2026</p>
+    <p>«لمّة» تطبيق لتنظيم المناسبات: الضيوف وردودهم، و«من يجيب وش»، وتقسيم الحساب. يعمل بدون حسابات، وبأقل قدر ممكن من البيانات، وأغلب ما تدخله يبقى على جهازك فقط.</p>
 
-    <h3>ما الذي يبقى على جهازك</h3>
-    <p>مناسباتك وضيوفك وتوزيع الأطباق وحسابات التقسيم تُحفظ على جهازك. لا نطلب إنشاء حساب، ولا نصل إلى جهات اتصالك أو موقعك.</p>
+    <h3>ما الذي يبقى على جهازك فقط</h3>
+    <ul>
+      <li>مناسباتك، وأسماء ضيوفك وردودهم، والأغراض، والمصاريف وتقسيمها.</li>
+      <li>أرقام جوالات الضيوف إذا أضفتها، وصورة البطاقة إذا اخترتها، واسمك كمضيف.</li>
+      <li>رقم الآيبان أو رقم المحفظة (STC Pay أو urpay) أو رابط الدفع إذا أدخلتها.</li>
+    </ul>
+    <p>هذه البيانات لا تُرسل إلينا. وقد تُضمَّن في النسخة الاحتياطية لجهازك على iCloud أو الكمبيوتر حسب إعدادات جهازك، وتخضع حينها لسياسة Apple.</p>
+
+    <h3>جهات الاتصال والصور</h3>
+    <p>عند «الإضافة من جهات الاتصال» يعرض نظام iOS قائمة جهاتك، ويصل التطبيق فقط إلى الأشخاص الذين تختارهم بنفسك (الاسم ورقم جوال واحد). لا يطلب التطبيق صلاحية الوصول إلى كل جهاتك. وبالمثل، عند اختيار صورة للبطاقة يصل التطبيق إلى الصورة التي تختارها فقط. وكل ذلك يُحفظ على جهازك.</p>
+
+    <h3>الموقع والخرائط</h3>
+    <p>لا يصل التطبيق إلى موقعك. عند البحث عن مكان المناسبة، يُرسل نص البحث إلى خرائط Apple لعرض النتائج، ويخضع ذلك <a href="https://www.apple.com/legal/privacy/">لسياسة خصوصية Apple</a>.</p>
+
+    <h3>المشاركة والواتساب</h3>
+    <p>عند مشاركة البطاقة أو النص، أو الإرسال عبر الواتساب، يفتح التطبيق الوسيلة التي تختارها والرسالة جاهزة، وأنت من يضغط إرسال. ما يُرسل يمر عبر ذلك التطبيق ويخضع لسياسته، ولا نستلم نحن نسخة منه.</p>
 
     <h3>رابط الدعوة</h3>
-    <p>عند إنشاء رابط دعوة، تُرسل إلى خادم الدعوات البيانات اللازمة لعرض الدعوة واستقبال ردود الضيوف فقط: تفاصيل المناسبة التي تشاركها وأسماء الضيوف وردودهم. لا يحفظ الخادم عناوين IP، وتُحذف بيانات المناسبة تلقائياً بعد 30 يوماً من تاريخها. من يملك رابط الدعوة يستطيع رؤية ما شاركته فيه، فشاركه مع ضيوفك فقط.</p>
+    <p class="note">هذه الميزة غير مفعّلة حالياً، وستعمل في تحديث قادم.</p>
+    <p>عند إنشاء رابط دعوة، تُرسل إلى خادم الدعوات بطاقة المناسبة فقط: العنوان، والموعد، واسمك كمضيف، والأغراض المطلوبة، والمكان إذا اخترت إظهاره. ولا تُرسل قائمة ضيوفك ولا أرقامهم.</p>
+    <p>من يفتح الرابط ويرد عليه يكتب بنفسه اسمه وردّه والأغراض التي سيجيبها، وتُحفظ لتصلك في التطبيق. أما أي زائر آخر للصفحة فيرى عدد الحضور والأغراض المحجوزة فقط، بدون أسماء.</p>
+    <ul>
+      <li>الخادم داخل المملكة العربية السعودية.</li>
+      <li>لا يحفظ عناوين IP، ولا يستخدم أدوات تتبّع أو تحليلات.</li>
+      <li>الكوكي الوحيد يحفظ رمز رد الضيف حتى يقدر يعدّله أو يحذفه من نفس الجهاز.</li>
+      <li>كل بيانات المناسبة تُحذف تلقائياً بعد 30 يوماً من موعدها. وتُحذف فوراً إذا أوقفت الرابط أو حذفت المناسبة من التطبيق.</li>
+      <li>يستطيع الضيف حذف رده بنفسه في أي وقت من صفحة الدعوة.</li>
+      <li>تتوقف الدعوة تلقائياً إذا تكررت البلاغات عنها.</li>
+    </ul>
 
-    <h3>الاشتراكات</h3>
-    <p>اشتراك «لمّة بلس» يتم عبر Apple، ولا تصلنا بيانات بطاقتك أو وسيلة دفعك. تدير اشتراكك أو تلغيه من إعدادات حساب Apple لديك.</p>
+    <h3>الاشتراكات والمشتريات</h3>
+    <p>مشتريات «لمّة بلس» تتم عبر Apple، ولا تصلنا بيانات بطاقتك ولا وسيلة دفعك. يتحقق التطبيق من مشترياتك عبر Apple فقط.</p>
+
+    <h3>التذكيرات</h3>
+    <p>تذكيرات المناسبات إشعارات محلية يجدولها جهازك، ولا تمر بأي خادم.</p>
 
     <h3>ما لا نفعله</h3>
     <ul>
-      <li>لا إعلانات ولا تتبّع لنشاطك عبر التطبيقات أو المواقع.</li>
-      <li>لا بيع لبياناتك ولا مشاركة لها لأغراض تسويقية.</li>
-      <li>لا حسابات، فلا كلمات مرور تُحفظ عندنا.</li>
+      <li>لا إعلانات، ولا تتبّع لنشاطك عبر التطبيقات أو المواقع، ولا أدوات تحليلات.</li>
+      <li>لا نبيع بياناتك، ولا نشاركها لأغراض تسويقية.</li>
+      <li>لا حسابات، فلا كلمات مرور محفوظة عندنا.</li>
     </ul>
 
-    <h3>حذف بياناتك</h3>
-    <p>بيانات الجهاز تُحذف بحذف المناسبة داخل التطبيق أو حذف التطبيق. وبيانات رابط الدعوة تُحذف تلقائياً بعد 30 يوماً من المناسبة، ويمكنك طلب حذفها قبل ذلك بمراسلتنا مع رابط الدعوة.</p>
+    <h3>حقوقك</h3>
+    <p>وفق نظام حماية البيانات الشخصية في المملكة، لك الحق في أن تعرف ما نعالجه من بياناتك، وأن تطلع عليه، وأن تصححه أو تطلب حذفه. البيانات المحفوظة على جهازك تديرها أنت مباشرة: عدّلها أو احذفها من التطبيق، أو احذف التطبيق. ولأي طلب يخص بيانات رابط الدعوة، راسلنا مع الرابط.</p>
+
+    <h3>الأطفال</h3>
+    <p>التطبيق غير موجه للأطفال دون 13 سنة.</p>
+
+    <h3>تغييرات هذه السياسة</h3>
+    <p>إذا غيّرنا هذه السياسة نحدّث تاريخها أعلى الصفحة. وأي تغيير جوهري، مثل إرسال بيانات جديدة إلى خادم، نوضحه داخل التطبيق قبل تطبيقه.</p>
   </section>
 
   <section>
     <h2>الدعم</h2>
-    <p>لأي سؤال أو ملاحظة أو طلب حذف بيانات، راسلنا وسنرد عليك:</p>
+    <p>لأي سؤال أو ملاحظة أو طلب يخص بياناتك، راسلنا وسنرد عليك:</p>
     <p><a class="mail" href="mailto:engbander@hotmail.com">engbander@hotmail.com</a></p>
   </section>
 
-  <section class="en" lang="en">
+  <section class="en" lang="en" id="en">
     <h2>Privacy Policy &amp; Support — LAMMA</h2>
-    <p>Last updated: 19 December 2026</p>
-    <p>LAMMA organises Saudi gatherings: guests and RSVPs, dish assignments, and bill splitting. It is designed to work without accounts and with as little data as possible.</p>
-    <h3>What stays on your device</h3>
-    <p>Your events, guests, dish assignments and bill splits are stored on your device. There is no account, and the app does not access your contacts or location.</p>
+    <p>Last updated: 31 December 2026</p>
+    <p>LAMMA organises gatherings: guests and RSVPs, who brings what, and bill splitting. It works without accounts, with as little data as possible, and most of what you enter never leaves your device.</p>
+    <h3>What stays on your device only</h3>
+    <ul>
+      <li>Your gatherings, guest names and replies, items, and expenses and their split.</li>
+      <li>Guest phone numbers if you add them, a card photo if you choose one, and your host name.</li>
+      <li>An IBAN, a wallet number (STC Pay or urpay) or a payment link, if you enter them.</li>
+    </ul>
+    <p>None of this is sent to us. It may be included in your device's iCloud or computer backup, depending on your settings, under Apple's policy.</p>
+    <h3>Contacts and photos</h3>
+    <p>"Add from contacts" uses the iOS contact picker: the app receives only the people you pick (name and one phone number) and never asks for access to all your contacts. Likewise, choosing a card photo gives the app only that photo. Both stay on your device.</p>
+    <h3>Location and maps</h3>
+    <p>The app does not access your location. When you search for a place, the search text is sent to Apple Maps to show results, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+    <h3>Sharing and WhatsApp</h3>
+    <p>When you share a card or text, or send through WhatsApp, the app opens the app you choose with the message ready, and you tap send. What you send goes through that app under its policy; we receive no copy.</p>
     <h3>Invite links</h3>
-    <p>When you create an invite link, only the data needed to show the invitation and collect guest replies is sent to the invite server: the event details you share, guest names and their responses. The server does not store IP addresses, and event data is deleted automatically 30 days after the event date. Anyone holding the link can see what you shared in it, so share it only with your guests.</p>
-    <h3>Subscriptions</h3>
-    <p>LAMMA Plus subscriptions are handled by Apple; we never receive your payment details. Manage or cancel your subscription in your Apple account settings.</p>
+    <p class="note">This feature is not enabled yet and will arrive in a future update.</p>
+    <p>Creating an invite link sends only the gathering card to the invite server: title, time, your host name, the items needed, and the place if you choose to show it. Your guest list and phone numbers are never sent.</p>
+    <p>Guests who reply type their own name, answer and the items they will bring, and these are kept so they reach you in the app. Any other visitor to the page sees only the head count and claimed items, without names.</p>
+    <ul>
+      <li>The server is in Saudi Arabia.</li>
+      <li>It keeps no IP addresses and uses no tracking or analytics.</li>
+      <li>Its only cookie holds a guest's reply token, so they can edit or delete their reply from the same device.</li>
+      <li>Everything about a gathering is deleted automatically 30 days after its date, and at once if you stop the link or delete the gathering in the app.</li>
+      <li>Guests can delete their own reply at any time from the invitation page.</li>
+      <li>An invitation goes offline automatically after repeated reports.</li>
+    </ul>
+    <h3>Purchases</h3>
+    <p>LAMMA Plus purchases are handled by Apple; we never receive your payment details. The app checks your purchases with Apple only.</p>
+    <h3>Reminders</h3>
+    <p>Reminders are local notifications scheduled by your device and pass through no server.</p>
     <h3>What we do not do</h3>
     <ul>
-      <li>No ads and no tracking of your activity across apps or websites.</li>
+      <li>No ads, no tracking across apps or websites, no analytics.</li>
       <li>No sale of your data and no sharing for marketing.</li>
       <li>No accounts, so no passwords are stored with us.</li>
     </ul>
-    <h3>Deleting your data</h3>
-    <p>On-device data is removed by deleting the event in the app or deleting the app. Invite-link data is deleted automatically 30 days after the event; you may also email us the link to request earlier deletion.</p>
+    <h3>Your rights</h3>
+    <p>Under Saudi Arabia's Personal Data Protection Law you may learn what personal data we process, see it, correct it or ask us to delete it. Data on your device is in your hands: edit or delete it in the app, or delete the app. For invite-link data, email us with the link.</p>
+    <h3>Children</h3>
+    <p>The app is not directed at children under 13.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes we update the date above. Any material change, such as sending new data to a server, is explained in the app before it applies.</p>
     <h3>Support</h3>
-    <p>Questions, feedback or deletion requests: <a href="mailto:engbander@hotmail.com">engbander@hotmail.com</a></p>
+    <p>Questions, feedback or data requests: <a href="mailto:engbander@hotmail.com">engbander@hotmail.com</a></p>
   </section>
 
   <footer>لمّة — عزيمتك مرتبة</footer>
